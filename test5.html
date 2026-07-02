@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex box</title>
+    <style>
+        h1{
+            text-align:center;
+            padding:20px;
+            background-color: bisque;
+        }
+        .container{
+            border: 2px solid;
+            margin:  10px;
+            padding: 10px;
+            display:flex;
+            justify-content:space-around;
+            align-items:center;
+            width: 100%;
+            height:100%;
+            background-color:white(0, 0, 0);
+        
+        }
+        .card{
+            background-color: aquamarine;
+            padding: 26px;
+            flex-direction: row;
+            border: green solid;
+            margin: 10px;
+            border-radius: 10px;
+        }
+       .card img{
+            width:200px;
+            height:200px;
+            border-radius:10%;
+            padding: 10px;
+            margin: 10px;
+
+
+        }
+         .card h3 ,h4{
+            background-color: antiquewhite;
+            text-align: center;
+            margin: 10px;
+            padding: 10px;
+        }
+        .card{
+            transition: transform 0.05s;
+        }
+        .card:hover{
+            transform:scale(1.05);
+        }
+            
+            
+    </style>
+    
+</head>
+<body>
+    <h1>Barashada flex box</h1>
+    <div class="container">
+        <div class="card">
+            <img src="WhatsApp Image 2026-04-30 at 5.57.01 AM.jpeg" alt=""/>
+            <h3>rayan maxamed ahmed</h3>
+            <h4>web developer</h4>
+
+        </div>
+        <div class="card">
+            <img src="WhatsApp Image 2026-06-17 at 1.10.43 AM.jpeg" alt=""/>
+            <h3>cadnan cabdi muhumed </h3>
+            <h4>software engineer</h4>
+
+        </div>
+        <div class="card">
+            <img src="WhatsApp Image 2026-06-17 at 1.10.44 AM.jpeg" alt=""/>
+            <h3>zakariye nur </h3>
+            <h4>data scientist</h4>
+    </div>
+    
+</body>
+</html>
